@@ -1,0 +1,35 @@
+{
+  "name": "web-developer-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website Developer portfolio of Maria Zha-Zha Cornillez Bio: Next.js, React, TypeScript, Supabase projects with case studies.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "node scripts/serve-out.mjs 3000",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "tsx --test tests/*.test.ts",
+    "test:e2e": "node tests/e2e.mjs",
+    "resume:pdf": "node scripts/make-resume-pdf.mjs",
+    "shots": "node scripts/capture-shots.mjs",
+    "check": "npm run typecheck && npm run test:unit && npm run build"
+  },
+  "engines": { "node": ">=20.9.0" },
+  "dependencies": {
+    "lucide-react": "^1.79.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^22",
+    "@types/react": "^19.3.1",
+    "@types/react-dom": "^19.3.0",
+    "playwright": "^1.65.1",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
